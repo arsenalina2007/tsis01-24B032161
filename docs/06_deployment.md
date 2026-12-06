@@ -19,7 +19,7 @@ v1.0 232fa5ee8cef49303146fb284bd80313ffd643c9
 - docs/evidence/deployed_mobile.png (phone)
 
 ## Checks on hosted site
-[FILL after the tests: languages kk, ru and en on desktop and mobile, navigation, links, console without errors, HTTPS. Write only what you really checked.]
+Checks on hosted site»: «Opened the site on desktop (Chrome, Edge) and phone, checked all three languages, navigation and links, console had no errors in incognito
 
 ## Hosting limitations
 InfinityFree adds ?i=1 to the address on the first visit. It is a protection of the hosting against bots. The free hosting can also be slow or unavailable for a short time.

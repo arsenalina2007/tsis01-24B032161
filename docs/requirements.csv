@@ -1,5 +1,4 @@
 id,type,parent,text,priority,iteration
-id,type,parent,text,priority,iteration
 FR-01,FR,,Visitor can switch the site language between Kazakh and Russian and English,high,1
 FR-02,FR,,Language switch changes the html lang attribute and the page title,high,1
 FR-03,FR,,Site shows an intro with the owner name and a short description,high,1

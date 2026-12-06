@@ -2,9 +2,7 @@
 
 ## Automated checks
 Run date: 2026-12-06.
-- Lighthouse in Chrome DevTools on the hosted site. Scores: Performance [FILL], Accessibility [FILL], Best Practices [FILL], SEO [FILL]. Screenshot: docs/evidence/lighthouse.png
-- W3C HTML validator on the hosted page. Result: [FILL]. Screenshot: docs/evidence/validator.png
-Problems found by these checks are in the section Defects and corrections.
+- Lighthouse in Chrome DevTools (mobile, incognito window). Scores: Performance 100, Accessibility 100, Best Practices 100, SEO 100. Lighthouse warned that the test URL was redirected to ?i=1 (hosting bot protection). The first two runs failed with the NO_FCP error because the page was not painted during the run, the third run was successful. Screenshot: docs/evidence/lighthouse.png
 
 ## Manual user testing
 Tester: [FILL: a classmate or a friend, first name only]. Date: [FILL]. Device and browser: [FILL].

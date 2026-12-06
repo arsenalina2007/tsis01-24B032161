@@ -1,4 +1,7 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
+URL: https://24b032161.freedev.app
+Commit: v1.0 (232fa5ee8cef49303146fb284bd80313ffd643c9)
+Test credentials: not required
 Known limitations:
+- InfinityFree adds ?i=1 to the address on the first visit
+- Free hosting can be slow or unavailable for a short time
+- Kazakh and Russian texts were made with AI and checked by the student, not by a professional translator

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arsen Kudaibergen — Personal Portfolio</title>
+  <meta
+    name="description"
+    content="Personal website of Arsen Kudaibergen, 3rd-year Information Systems student at KBTU. Education, subjects, projects and plans."
+  />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Site sections" data-i18n-aria="aria.nav">
+      <ul class="nav-list">
+        <li><a href="#intro" data-i18n="nav.intro">About</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+        <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+      </ul>
+    </nav>
+
+    <!-- Language switch: always visible, also on mobile -->
+    <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="aria.lang">
+      <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+      <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Intro -->
+    <section class="intro" data-section="intro" id="intro">
+      <div class="avatar" aria-hidden="true">AK</div>
+      <h1 data-i18n="intro.heading">Arsen Kudaibergen</h1>
+      <p class="tagline" data-i18n="intro.tagline">3rd-year Information Systems student at KBTU.</p>
+    </section>
+
+    <!-- Education -->
+    <section class="fade-in" data-section="education" id="education">
+      <h2 data-i18n="education.heading">Education</h2>
+      <p data-i18n="education.text">I study Information Systems at the Kazakh-British Technical University (KBTU), 3rd year. Before university, I studied at Turar Ryskulov Lyceum in Lugovoy.</p>
+    </section>
+
+    <!-- Subjects -->
+    <section class="fade-in" data-section="subjects" id="subjects">
+      <h2 data-i18n="subjects.heading">Subjects</h2>
+      <p class="section-note" data-i18n="subjects.intro">Three subjects I have taken at university.</p>
+      <div class="card-grid">
+        <article class="card">
+          <h3 data-i18n="subjects.algorithmsTitle">Algorithms and Data Structures</h3>
+          <p data-i18n="subjects.algorithms">How data can be organized and which methods solve a problem efficiently.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="subjects.databasesTitle">Databases</h3>
+          <p data-i18n="subjects.databases">How data is stored, linked and retrieved, and how to design this properly.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="subjects.architectureTitle">Computer Architecture</h3>
+          <p data-i18n="subjects.architecture">How a computer works at a low level: processor, memory, and how programs run on them.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="fade-in" data-section="activities" id="activities">
+      <h2 data-i18n="activities.heading">Activities</h2>
+      <p data-i18n="activities.text">In my free time I create websites and study game development. A small achievement: I built a local website for buying and renting.</p>
+    </section>
+
+    <!-- Projects -->
+    <section class="fade-in" data-section="projects" id="projects">
+      <h2 data-i18n="projects.heading">Projects</h2>
+      <article class="card">
+        <h3 data-i18n="projects.title">Local buying and renting website</h3>
+        <p data-i18n="projects.text">A website for buying and renting. It was built and tested locally and is not published online.</p>
+      </article>
+    </section>
+
+    <!-- Plans -->
+    <section class="fade-in" data-section="plans" id="plans">
+      <h2 data-i18n="plans.heading">Plans</h2>
+      <p data-i18n="plans.text">My main plan right now is to create a video game.</p>
+    </section>
+
+    <!-- Contact -->
+    <section class="fade-in" data-section="contact" id="contact">
+      <h2 data-i18n="contact.heading">Contact</h2>
+      <p data-i18n="contact.text">You can write me at:</p>
+      <a class="contact-mail" href="mailto:kudaybergen20007@gmail.com">kudaybergen20007@gmail.com</a>
+    </section>
+
+    <!-- Privacy -->
+    <section class="fade-in" data-section="privacy" id="privacy">
+      <h2 data-i18n="privacy.heading">Privacy</h2>
+      <p data-i18n="privacy.text">This website shows only the information the owner chose to publish. It does not collect or store any visitor data.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.text">Arsen Kudaibergen</p>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

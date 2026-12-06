@@ -1,1 +1,43 @@
 id,type,parent,text,priority,iteration
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch the site language between Kazakh and Russian and English,high,1
+FR-02,FR,,Language switch changes the html lang attribute and the page title,high,1
+FR-03,FR,,Site shows an intro with the owner name and a short description,high,1
+FR-04,FR,,Site shows education: KBTU and major and year and previous school,high,1
+FR-05,FR,,Site shows three studied subjects with a short honest description,medium,1
+FR-06,FR,,Site shows interests and one small achievement,medium,1
+FR-07,FR,,Site shows the buying and renting project and says it is local and not published,medium,1
+FR-08,FR,,Site shows future plans,medium,1
+FR-09,FR,,Visitor can contact the owner by an email link,high,1
+FR-10,FR,,Site shows a short privacy statement,high,1
+FR-11,FR,,Site remembers the chosen language after reload,low,2
+FR-12,FR,,Navigation links move the visitor to each section,medium,1
+NFR-01,NFR,,Responsive layout: no horizontal scrolling at 375 px width,high,1
+NFR-02,NFR,,Accessibility: keyboard use and visible focus and alt text and good contrast,high,2
+NFR-03,NFR,,Privacy: no phone and no home address and no grades and no documents and no photo,high,1
+NFR-04,NFR,,Security: HTTPS only and no secrets in the repository and no external scripts and no forms,high,2
+NFR-05,NFR,,Performance: total site size under 500 KB and no external requests,medium,2
+NFR-06,NFR,,Maintainability: texts are separate from the layout and README and AGENTS.md exist,medium,2
+NFR-07,NFR,,Compatibility: works in Chrome and in one more browser,medium,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh and html lang is kk",high,1
+US-03,US,FR-01,As a visitor I want to read the site in English,high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then all text is English and html lang is en",high,1
+US-04,US,FR-04,As a visitor I want to see where the owner studies,high,1
+AC-04,AC,US-04,"Given the education section, When I open the page, Then I see KBTU and Information Systems and 3rd year and the previous school",high,1
+US-05,US,FR-05,As a visitor I want to see the subjects and the project of the owner,medium,1
+AC-05,AC,US-05,"Given the subjects section, When I open the page, Then I see three subjects with descriptions",medium,1
+AC-06,AC,US-05,"Given the projects section, When I open the page, Then I see that the project is local and not published",medium,1
+US-06,US,FR-09,As a visitor I want to contact the owner,high,1
+AC-07,AC,US-06,"Given the contact section, When I click the email link, Then my mail app opens with the owner address",high,1
+US-07,US,FR-11,As a returning visitor I want my language to be remembered,low,2
+AC-08,AC,US-07,"Given I selected RU, When I reload the page, Then the page is still in Russian",low,2
+US-08,US,NFR-01,As a phone user I want to read the site without sideways scrolling,high,1
+AC-09,AC,US-08,"Given a 375 px wide screen, When I open the page, Then there is no horizontal scrolling",high,1
+AC-10,AC,US-08,"Given a 375 px wide screen, When I look at the header, Then the three language buttons are visible and can be tapped",high,1
+US-09,US,NFR-02,As a keyboard user I want to use the site without a mouse,medium,2
+AC-11,AC,US-09,"Given the home page, When I press Tab, Then the focus is visible and I can reach the language buttons and the navigation links",medium,2
+US-10,US,FR-10,As a visitor I want to know what data the site collects,high,1
+AC-12,AC,US-10,"Given the privacy section, When I open the page, Then I see a privacy statement and no phone or address anywhere",high,1

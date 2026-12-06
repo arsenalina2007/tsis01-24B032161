@@ -1,0 +1,8 @@
+flowchart LR
+    V[Visitor browser] --> H[index.html]
+    H --> C[css/style.css]
+    H --> T[js/translations.js]
+    H --> A[js/app.js]
+    A --> T
+    A --> L[(localStorage: language)]
+    HOST[InfinityFree hosting over HTTPS] --> H

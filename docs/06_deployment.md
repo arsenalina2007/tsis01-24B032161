@@ -9,7 +9,7 @@
 https://24b032161.freedev.app
 
 ## Release tag
-v1.0 [FILL: the 40-character commit SHA after you create the tag]
+v1.0 232fa5ee8cef49303146fb284bd80313ffd643c9
 
 ## Launch date
 2026-12-06

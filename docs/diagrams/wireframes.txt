@@ -1,0 +1,45 @@
+DESKTOP
++--------------------------------------------------------------+
+| About Education Subjects Activities Projects Plans Contact   |
+| Privacy                                      [KK] [RU] [EN]  |
++--------------------------------------------------------------+
+|                          (  AK  )                            |
+|                      Arsen Kudaibergen                       |
+|              3rd-year Information Systems student            |
++--------------------------------------------------------------+
+| Education                                                    |
+| text text text                                               |
++--------------------------------------------------------------+
+| Subjects                                                     |
+| [ Algorithms ]   [ Databases ]   [ Computer Architecture ]  |
++--------------------------------------------------------------+
+| Activities / Projects / Plans / Contact / Privacy            |
+| (one section under another)                                 |
++--------------------------------------------------------------+
+| Footer: name                                                 |
++--------------------------------------------------------------+
+
+MOBILE (375 px)
++-----------------------+
+| About Education       |
+| Subjects Activities   |
+| Projects Plans        |
+| Contact Privacy       |
+| [KK] [RU] [EN]        |
++-----------------------+
+|       (  AK  )        |
+|   Arsen Kudaibergen   |
+|  short description    |
++-----------------------+
+| Education             |
+| text text             |
++-----------------------+
+| Subjects              |
+| [ Algorithms ]        |
+| [ Databases ]         |
+| [ Computer Arch. ]    |
++-----------------------+
+| Activities, Projects, |
+| Plans, Contact,       |
+| Privacy (one by one)  |
++-----------------------+

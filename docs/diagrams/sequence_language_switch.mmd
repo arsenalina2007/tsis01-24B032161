@@ -1,0 +1,15 @@
+sequenceDiagram
+    actor V as Visitor
+    participant P as Page index.html
+    participant A as app.js
+    participant T as translations.js
+    participant S as localStorage
+    V->>P: Click RU button
+    P->>A: click event
+    A->>T: get texts for ru
+    T-->>A: Russian texts
+    A->>P: update data-i18n elements, title, meta description
+    A->>P: set html lang to ru
+    A->>S: save language ru
+    P-->>V: Page is shown in Russian
+      

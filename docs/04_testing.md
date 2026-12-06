@@ -13,12 +13,12 @@ All tests with steps, expected and actual results are in docs/tests.csv.
 ## Defects and corrections
 - Defect 1: In requirements.csv the header line was duplicated. Found by checking the file on GitHub. Fixed in the commit "Fix duplicate header in requirements.csv".
 - Defect 2: Files were first uploaded to htdocs/htdocs, so the site did not open. Found while uploading. Fixed by moving the files to htdocs.
-- [FILL: add every other defect from your tests, or write that you found no more]
+ - Defect 3: The generated code had three external bolt.new meta tags, an unsafe saved-language check, untranslated aria labels and invented details in the texts. Found by the code review (ai/exchange-04.md). Fixed in src/.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
-HTTPS: the site opens over https://24b032161.freedev.app. [FILL: confirm in Chrome that it says secure]
+HTTPS: the site opens over https://24b032161.freedev.app. I checked it in Edge, the address bar shows a lock and https.
 Input validation: the site has no forms and no text fields, so there is no visitor input to validate.
 Secrets: the repository has no passwords, tokens or keys. The hosting password is not in the repository.
 Authentication: not used.
-Failure handling: if localStorage does not work, the site still works in English. [FILL: confirm that app.js has try/catch]
+Failure handling: if localStorage does not work, the site still works in English. app.js reads and writes localStorage inside try/catch.
 Backup: the source is in the GitHub repository and also on my computer.

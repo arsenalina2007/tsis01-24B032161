@@ -5,9 +5,9 @@ Run date: 2026-12-06.
 - Lighthouse in Chrome DevTools (mobile, incognito window). Scores: Performance 100, Accessibility 100, Best Practices 100, SEO 100. Lighthouse warned that the test URL was redirected to ?i=1 (hosting bot protection). The first two runs failed with the NO_FCP error because the page was not painted during the run, the third run was successful. Screenshot: docs/evidence/lighthouse.png
 
 ## Manual user testing
-Tester: [FILL: a classmate or a friend, first name only]. Date: [FILL]. Device and browser: [FILL].
+Tester: Bekarys. Date: 06.12.2026. Device and browser: Samsung galaxy s26 ultra, Chrome.
 The tester opened the site, switched all three languages, used the menu and read all sections on a phone.
-What the tester said: [FILL: real comments, even small ones].
+What the tester said: He saw a regular site. Changed languages, touched selections. Everything worked.
 All tests with steps, expected and actual results are in docs/tests.csv.
 
 ## Defects and corrections
